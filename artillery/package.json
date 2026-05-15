@@ -1,0 +1,28 @@
+{
+  "name": "artillery-web-tests-and-store",
+  "version": "1.0.0",
+  "description": "",
+  "homepage": "https://github.com/alanionita/artillery-web-tests-and-store#readme",
+  "bugs": {
+    "url": "https://github.com/alanionita/artillery-web-tests-and-store/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/alanionita/artillery-web-tests-and-store.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test:ui-portfolio-tests--dev": "artillery run --environment dev --env-file=./.env --output ./out/report--ui-portfolio-tests.json .artillery/ui-portfolio-tests/config.yml",
+    "test:ui-portfolio-tests--prod": "artillery run --environment prod --env-file=./.env --output ./out/report--ui-portfolio-tests.json .artillery/ui-portfolio-tests/config.yml"
+  },
+  "dependencies": {
+    "artillery": "^2.0.30",
+    "dotenv": "^17.2.3"
+  },
+  "volta": {
+    "node": "24.13.0"
+  }
+}

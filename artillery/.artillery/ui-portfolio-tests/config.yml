@@ -1,0 +1,32 @@
+config:
+  target: "{{ $env.BASE_URL }}"
+  engines:
+    playwright: {
+      trace: {
+        enabled: true
+      },
+      extendedMetrics: true,
+      aggregateByName: true
+    }
+  environments:
+    dev:
+      phases:
+        - duration: '1m'
+          arrivalRate: 1
+          name: "[dev] Baseline Load"
+    prod:
+      phases:
+        - duration: '1m'
+          arrivalRate: 1
+          name: "[prod] Baseline Load"
+        - duration: '2m'
+          arrivalRate: 50
+          name: "[prod] Spike Test"
+        - duration: '1h'
+          arrivalRate: 5
+          name: "[prod] Soak Test"
+  processor: '../../playwright/artilleryFlows.js'
+scenarios:
+  - engine: playwright
+    testFunction: loadSite
+    

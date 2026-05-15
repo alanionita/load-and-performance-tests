@@ -1,0 +1,9 @@
+out/
+out/**/**
+
+# Local docs
+tmp/
+tmp/**/**
+
+.env
+.env.*
