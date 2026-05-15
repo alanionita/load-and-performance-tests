@@ -1,11 +1,13 @@
-# Artillery Web Tests and Store
+# Load and Performance tests
 
 Combines Artillery + Playwright to create a sample collector for UI load. 
 
 Goal:
-- Create a load on a UI
+- Create a load test on a UI
 - Measure Web Vitals and Memory
 - Output as reports or Observability push
+- Create a load test on an API
+- Output as reports
 
 ## Intentions
 
